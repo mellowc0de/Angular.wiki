@@ -1,4 +1,5 @@
 # Required software and packages
-[Nodejs](link)
+[Nodejs](https://nodejs.org/en/)
 
-[AngularCLI](link)
+[AngularCLI](https://angular.io/guide/setup-local) <br/>
+[AngularCLI Reference](https://angular.io/cli)
