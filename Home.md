@@ -1,5 +1,5 @@
-# Welcome to my Angular wiki!
-This repository is a learning project that is meant for studying, learning, and building with the Angular front-end framework. 
+# Welcome to my AngularFrame wiki!
+_This repository is a learning project that is meant for studying, learning, and building with the Angular front-end framework._
 
 | Section | Title | Link |
 | :--- | :---: | ---: |
