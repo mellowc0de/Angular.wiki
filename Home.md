@@ -3,6 +3,6 @@ This repository is a learning project that is meant for studying, learning, and 
 
 | Section | Title | Link |
 | --- | --- | --- |
-| 01 | Requirements | link1 |
+| 01 | Requirements | [Req.](1.0-Requirements#required-software-and-packages) |
 | 02 | Installation | link2 |
 | 03 | Build | link3 |
