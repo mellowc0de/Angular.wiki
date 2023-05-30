@@ -4,5 +4,5 @@ This repository is a learning project that is meant for studying, learning, and 
 | Section | Title | Link |
 | --- | --- | --- |
 | 01 | Requirements | [Req.](1.0-Requirements) |
-| 02 | Installation | link2 |
+| 02 | Installation | [Install](2.0-Installation) |
 | 03 | Build | link3 |
