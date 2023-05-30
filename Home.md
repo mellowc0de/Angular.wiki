@@ -3,6 +3,6 @@ This repository is a learning project that is meant for studying, learning, and 
 
 | Section | Title | Link |
 | --- | --- | --- |
-| 01 | title1 | link1 |
-| 02 | title2 | link2 |
+| 01 | Requirements | link1 |
+| 02 | Installation | link2 |
 | 03 | title3 | link3 |
